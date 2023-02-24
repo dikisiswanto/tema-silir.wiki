@@ -10,7 +10,7 @@ menjadi
 ```php
 <h1 class="brand-title text-lg lg:text-xl text-white">Sistem Informasi <?= NAMA_DESA ?></h1>
 ```
-3. Lakukan hal yang sama dengan membuka file `commons/header`. Hapus kata `typed pada baris 49
+3. Lakukan hal yang sama dengan membuka file `commons/header.php`. Hapus kata `typed pada baris 49
 ```php
 <span class="brand-title typed">Sistem Informasi <?= NAMA_DESA ?></span>
 ```
